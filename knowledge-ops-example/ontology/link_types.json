@@ -1,0 +1,6 @@
+[
+  {"from": "기업", "property": "program", "to": "프로그램", "meaning": "기업이 참여한 프로그램"},
+  {"from": "미팅", "property": "company", "to": "기업", "meaning": "미팅에서 다룬 기업"},
+  {"from": "미팅", "property": "decision", "to": "결정", "meaning": "미팅에서 나온 결정"},
+  {"from": "결정", "property": "source", "to": "미팅", "meaning": "결정의 근거가 된 미팅"}
+]

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" font-family="Pretendard, 'Apple SD Gothic Neo', sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#17665F"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8A8A8A"/></marker>
+  </defs>
+  <rect x="0" y="0" width="860" height="400" fill="#FFFFFF"/>
+  <text x="20" y="28" font-size="15" font-weight="700" fill="#1F1F1F">객체와 링크</text>
+  <g font-size="14" text-anchor="middle">
+    <rect x="20" y="60" width="150" height="70" rx="8" fill="#F3F7F6" stroke="#17665F" stroke-width="1.5"/>
+    <text x="95" y="90" font-weight="700" fill="#1F1F1F">프로그램</text>
+    <text x="95" y="112" font-size="11.5" fill="#4A4A4A">이름 · 운영 기간</text>
+    <rect x="250" y="60" width="170" height="70" rx="8" fill="#F3F7F6" stroke="#17665F" stroke-width="1.5"/>
+    <text x="335" y="90" font-weight="700" fill="#1F1F1F">기업</text>
+    <text x="335" y="112" font-size="11.5" fill="#4A4A4A">단계 · 졸업 여부 · 매출</text>
+    <rect x="250" y="200" width="170" height="70" rx="8" fill="#F3F7F6" stroke="#17665F" stroke-width="1.5"/>
+    <text x="335" y="230" font-weight="700" fill="#1F1F1F">미팅</text>
+    <text x="335" y="252" font-size="11.5" fill="#4A4A4A">날짜 · 주제</text>
+    <rect x="20" y="200" width="150" height="70" rx="8" fill="#F3F7F6" stroke="#17665F" stroke-width="1.5"/>
+    <text x="95" y="230" font-weight="700" fill="#1F1F1F">결정</text>
+    <text x="95" y="252" font-size="11.5" fill="#4A4A4A">내용 · 확정도</text>
+  </g>
+  <g stroke="#17665F" stroke-width="1.6" fill="none" marker-end="url(#a)">
+    <line x1="248" y1="95" x2="173" y2="95"/>
+    <line x1="335" y1="198" x2="335" y2="133"/>
+    <line x1="248" y1="235" x2="173" y2="235"/>
+  </g>
+  <g font-size="11.5" fill="#17665F" text-anchor="middle">
+    <text x="210" y="86">참여</text>
+    <text x="368" y="170">다룬 기업</text>
+    <text x="210" y="226">결정·근거</text>
+  </g>
+  <line x1="440" y1="40" x2="440" y2="380" stroke="#D9D9D9" stroke-width="1"/>
+  <text x="470" y="28" font-size="15" font-weight="700" fill="#1F1F1F">액션과 판정 로직</text>
+  <g font-size="13.5" text-anchor="middle">
+    <rect x="470" y="60" width="370" height="84" rx="8" fill="#17665F"/>
+    <text x="655" y="88" font-weight="700" fill="#FFFFFF">액션: 객체를 변경하는 유일한 경로</text>
+    <text x="655" y="110" font-size="11.5" fill="#E6F0EE">승인 등급(자동 / 담당자 확인 / 승인 요청) · 전제 조건 검사</text>
+    <text x="655" y="128" font-size="11.5" fill="#E6F0EE">누가·언제·무엇을 변경했는지 기록</text>
+    <rect x="470" y="190" width="170" height="70" rx="8" fill="#F3F7F6" stroke="#17665F" stroke-width="1.5"/>
+    <text x="555" y="220" font-weight="700" fill="#1F1F1F">지식베이스</text>
+    <text x="555" y="242" font-size="11.5" fill="#4A4A4A">기준값은 한 곳에만</text>
+    <rect x="670" y="190" width="170" height="70" rx="8" fill="#F3F7F6" stroke="#17665F" stroke-width="1.5"/>
+    <text x="755" y="220" font-weight="700" fill="#1F1F1F">판정 로직</text>
+    <text x="755" y="242" font-size="11.5" fill="#4A4A4A">기준 × 객체 속성</text>
+    <rect x="670" y="300" width="170" height="64" rx="8" fill="#FFFFFF" stroke="#17665F" stroke-width="1.5"/>
+    <text x="755" y="327" font-weight="700" fill="#1F1F1F">판정 결과 + 근거</text>
+    <text x="755" y="348" font-size="11.5" fill="#4A4A4A">없으면 「판정 불가」</text>
+  </g>
+  <g stroke="#17665F" stroke-width="1.6" fill="none" marker-end="url(#a)">
+    <line x1="642" y1="225" x2="667" y2="225"/>
+    <line x1="755" y1="262" x2="755" y2="297"/>
+    <path d="M470,102 C420,102 430,95 423,95"/>
+  </g>
+  <path d="M700,190 C700,170 420,175 422,112" stroke="#8A8A8A" stroke-width="1.3" stroke-dasharray="4 4" fill="none" marker-end="url(#g)"/>
+  <text x="742" y="182" font-size="11" fill="#8A8A8A" text-anchor="end">객체 속성 읽기</text>
+  <text x="20" y="320" font-size="12" fill="#4A4A4A">· 속성은 액션으로만 변경된다</text>
+  <text x="20" y="342" font-size="12" fill="#4A4A4A">· 링크는 매번 무결성을 검사한다</text>
+  <text x="20" y="364" font-size="12" fill="#4A4A4A">· 기준이 변경되면 판정도 함께 변경된다</text>
+</svg>

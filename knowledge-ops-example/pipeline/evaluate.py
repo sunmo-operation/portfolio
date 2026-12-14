@@ -6,6 +6,7 @@ import os
 import sys
 
 from ask import answer
+from ontology import judge
 from common import ROOT
 
 
@@ -17,8 +18,15 @@ def main():
         passed = all(m in a for m in item["must"])
         ok += passed
         print(f"{'통과' if passed else '실패'} · {item['q']}")
-    print(f"\n{ok}/{len(qs)} 통과")
-    sys.exit(0 if ok == len(qs) else 1)
+    js = json.load(open(os.path.join(ROOT, "eval", "judgments.json"), encoding="utf-8"))
+    jok = 0
+    for j in js:
+        r, _ = judge(j["fn"], j["obj"])
+        passed = r == j["expect"]
+        jok += passed
+        print(f"{'통과' if passed else '실패'} · 판정 {j['fn']} {j['obj']} → {r}")
+    print(f"\n질문 {ok}/{len(qs)} · 판정 {jok}/{len(js)} 통과")
+    sys.exit(0 if ok == len(qs) and jok == len(js) else 1)
 
 
 if __name__ == "__main__":

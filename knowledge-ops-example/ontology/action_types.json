@@ -1,0 +1,18 @@
+{
+  "졸업 판정 기록": {
+    "target": "기업",
+    "params": ["company", "result"],
+    "precondition": "stage가 「수료」인 기업만 기록할 수 있다",
+    "effect": "graduated 속성을 바꾼다",
+    "tier": "담당자 확인",
+    "log": "ontology/action_log.jsonl에 누가·언제·무엇을 바꿨는지 남긴다"
+  },
+  "미팅 기록": {
+    "target": "미팅",
+    "params": ["date", "company", "topic"],
+    "precondition": "company가 존재하는 기업이어야 한다",
+    "effect": "미팅 객체를 새로 만든다",
+    "tier": "자동",
+    "log": "ontology/action_log.jsonl"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "선발 매출 기준": {
+    "input": "기업",
+    "reads": ["knowledge/concepts.json의 「선발 심사 매출 기준」", "기업.monthly_revenue_6m_avg"],
+    "logic": "기준값은 지식베이스 한 곳에서 읽는다. 기준이 객체에 없는 속성을 요구하면 판정하지 않고 「판정 불가」로 답한다"
+  },
+  "후속 지원 대상": {
+    "input": "기업",
+    "reads": ["knowledge/concepts.json의 「후속 지원」", "기업.stage"],
+    "logic": "후속 지원 정의가 지식베이스에 있고 기업이 수료 단계이면 대상"
+  }
+}

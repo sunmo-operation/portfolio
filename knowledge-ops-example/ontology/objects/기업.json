@@ -1,0 +1,23 @@
+{
+  "C-001": {
+    "name": "기업 A",
+    "program": "P-001",
+    "stage": "수료",
+    "graduated": true,
+    "monthly_revenue_6m_avg": 1500
+  },
+  "C-002": {
+    "name": "기업 B",
+    "program": "P-001",
+    "stage": "수료",
+    "graduated": false,
+    "monthly_revenue_6m_avg": 800
+  },
+  "C-003": {
+    "name": "기업 C",
+    "program": "P-001",
+    "stage": "진행 중",
+    "graduated": false,
+    "monthly_revenue_6m_avg": 2000
+  }
+}
