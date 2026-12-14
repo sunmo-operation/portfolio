@@ -1,0 +1,6 @@
+{
+  "일정": "data/raw의 회의록·메일 원문",
+  "용어": "knowledge/concepts.json (정의의 정본은 한 곳에만 둔다)",
+  "결정": "data/raw의 회의록 원문과 knowledge/concepts.json의 history",
+  "기준 변경": "승인 기록이 남은 knowledge/concepts.json"
+}

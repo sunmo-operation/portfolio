@@ -1,0 +1,4 @@
+proposals/*
+!proposals/.gitkeep
+__pycache__/
+knowledge/unanswered.jsonl

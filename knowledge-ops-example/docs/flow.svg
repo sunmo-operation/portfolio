@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 250" font-family="P, Pretendard, sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#17665F"/>
+    </marker>
+  </defs>
+  <g font-size="15" text-anchor="middle">
+    <rect x="5" y="40" width="150" height="92" rx="8" fill="#F3F7F6" stroke="#17665F" stroke-width="1.5"/>
+    <text x="80" y="72" font-weight="700" fill="#1F1F1F">① 원자료 수집</text>
+    <text x="80" y="96" font-size="12.5" fill="#4A4A4A">회의록·메일·문서</text>
+    <text x="80" y="115" font-size="12.5" fill="#4A4A4A">매일 자동 수집</text>
+
+    <rect x="180" y="40" width="150" height="92" rx="8" fill="#F3F7F6" stroke="#17665F" stroke-width="1.5"/>
+    <text x="255" y="72" font-weight="700" fill="#1F1F1F">② 변경 제안</text>
+    <text x="255" y="96" font-size="12.5" fill="#4A4A4A">바뀐 사실·결정을</text>
+    <text x="255" y="115" font-size="12.5" fill="#4A4A4A">초안으로 정리</text>
+
+    <rect x="355" y="40" width="150" height="92" rx="8" fill="#17665F" stroke="#17665F" stroke-width="1.5"/>
+    <text x="430" y="72" font-weight="700" fill="#FFFFFF">③ 담당자 승인</text>
+    <text x="430" y="96" font-size="12.5" fill="#E6F0EE">승인한 변경만</text>
+    <text x="430" y="115" font-size="12.5" fill="#E6F0EE">지식베이스에 반영</text>
+
+    <rect x="530" y="40" width="150" height="92" rx="8" fill="#F3F7F6" stroke="#17665F" stroke-width="1.5"/>
+    <text x="605" y="72" font-weight="700" fill="#1F1F1F">④ 지식베이스</text>
+    <text x="605" y="96" font-size="12.5" fill="#4A4A4A">판단 기준·용어</text>
+    <text x="605" y="115" font-size="12.5" fill="#4A4A4A">결정·수정 이력</text>
+
+    <rect x="705" y="40" width="150" height="92" rx="8" fill="#F3F7F6" stroke="#17665F" stroke-width="1.5"/>
+    <text x="780" y="72" font-weight="700" fill="#1F1F1F">⑤ 답변·판단 제안</text>
+    <text x="780" y="96" font-size="12.5" fill="#4A4A4A">근거를 붙여 제안</text>
+    <text x="780" y="115" font-size="12.5" fill="#4A4A4A">결정은 담당자</text>
+  </g>
+  <g stroke="#17665F" stroke-width="1.8" fill="none" marker-end="url(#ar)">
+    <line x1="157" y1="86" x2="176" y2="86"/>
+    <line x1="332" y1="86" x2="351" y2="86"/>
+    <line x1="507" y1="86" x2="526" y2="86"/>
+    <line x1="682" y1="86" x2="701" y2="86"/>
+    <path d="M780,134 C780,205 605,205 605,138"/>
+  </g>
+  <text x="692" y="222" font-size="12.5" text-anchor="middle" fill="#17665F" font-weight="600">틀린 판단은 날짜와 함께 규칙으로 기록해 다음 답변부터 적용</text>
+  <text x="430" y="24" font-size="12" text-anchor="middle" fill="#8A8A8A">사람이 승인하는 지점을 하나로 두고, 나머지는 자동으로 흐르게 설계</text>
+</svg>
