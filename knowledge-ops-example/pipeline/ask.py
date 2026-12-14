@@ -23,7 +23,7 @@ def find(question, concepts):
 
 def rules_for(name):
     path = os.path.join(KNOW, "rules.md")
-    return [l.strip("- \n") for l in open(path, encoding="utf-8") if l.startswith("- ") and name in l]
+    return [l.strip("- \n") for l in open(path, encoding="utf-8") if l.startswith("- ") and f"[{name}]" in l]
 
 
 def answer(question):
