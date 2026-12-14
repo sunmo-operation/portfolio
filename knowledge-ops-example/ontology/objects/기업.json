@@ -3,7 +3,7 @@
     "name": "기업 A",
     "program": "P-001",
     "stage": "수료",
-    "graduated": true,
+    "graduated": false,
     "monthly_revenue_6m_avg": 1500
   },
   "C-002": {
