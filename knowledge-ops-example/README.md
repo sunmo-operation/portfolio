@@ -17,7 +17,7 @@
 | ③ 승인 | 종류마다 정해진 승인 등급에 따라 반영한다 | `pipeline/approve.py`, `knowledge/approval_tiers.json` |
 | ④ 지식베이스 | 정의는 한 곳에만 두고 누가 언제 어떤 근거로 변경했는지 함께 기록한다 | `knowledge/concepts.json` |
 | ⑤ 답변 | 정의와 확정도, 근거, 최근 변경을 함께 답한다. 모르는 질문은 지어내지 않고 기록한다 | `pipeline/ask.py` |
-| 교정 | 틀린 답을 바로잡으면 규칙과 시험 질문을 함께 남긴다. 규칙은 다음 답변부터 붙고, 시험 질문은 같은 실수가 다시 나오면 평가에서 걸러 낸다 | `pipeline/correct.py` → `knowledge/rules.md`, `eval/questions.json` |
+| 교정 | 틀린 답을 바로잡으면 규칙과 시험 질문을 함께 남긴다. 규칙은 다음 답변부터 붙고 시험 질문은 같은 실수가 다시 나오는지 평가에서 확인한다 | `pipeline/correct.py` → `knowledge/rules.md`, `eval/questions.json` |
 | 평가 | 실제 업무 질문 묶음으로 답에 꼭 들어가야 할 사실이 있는지 확인한다 | `pipeline/evaluate.py`, `eval/questions.json` |
 
 ## 승인 등급
